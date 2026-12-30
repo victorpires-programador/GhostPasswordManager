@@ -29,58 +29,60 @@
         private void InitializeComponent()
         {
             lblUsuario = new Label();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
-            lblSenha = new Label();
+            txtUsuario = new TextBox();
+            txtSenha = new TextBox();
+            lblSenhaMestra = new Label();
             lnkEsquecerSenha = new LinkLabel();
             btnEntrar = new Button();
             btnCriarCofre = new Button();
             lblVersao = new Label();
             btnSair = new Button();
             lblPassManager = new Label();
+            lblMinimizar = new Label();
+            lblSair = new Label();
             SuspendLayout();
             // 
             // lblUsuario
             // 
             lblUsuario.AutoSize = true;
             lblUsuario.Font = new Font("Arial", 11.25F);
-            lblUsuario.Location = new Point(286, 174);
+            lblUsuario.Location = new Point(293, 174);
             lblUsuario.Name = "lblUsuario";
             lblUsuario.Size = new Size(62, 17);
             lblUsuario.TabIndex = 0;
             lblUsuario.Text = "Usuário:";
             // 
-            // textBox1
+            // txtUsuario
             // 
-            textBox1.Font = new Font("Arial", 11.25F);
-            textBox1.Location = new Point(354, 171);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(230, 25);
-            textBox1.TabIndex = 1;
+            txtUsuario.Font = new Font("Arial", 11.25F);
+            txtUsuario.Location = new Point(361, 171);
+            txtUsuario.Name = "txtUsuario";
+            txtUsuario.Size = new Size(230, 25);
+            txtUsuario.TabIndex = 1;
             // 
-            // textBox2
+            // txtSenha
             // 
-            textBox2.Font = new Font("Arial", 11.25F);
-            textBox2.Location = new Point(354, 215);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(230, 25);
-            textBox2.TabIndex = 2;
+            txtSenha.Font = new Font("Arial", 11.25F);
+            txtSenha.Location = new Point(361, 215);
+            txtSenha.Name = "txtSenha";
+            txtSenha.Size = new Size(230, 25);
+            txtSenha.TabIndex = 2;
             // 
-            // lblSenha
+            // lblSenhaMestra
             // 
-            lblSenha.AutoSize = true;
-            lblSenha.Font = new Font("Arial", 11.25F);
-            lblSenha.Location = new Point(294, 218);
-            lblSenha.Name = "lblSenha";
-            lblSenha.Size = new Size(54, 17);
-            lblSenha.TabIndex = 3;
-            lblSenha.Text = "Senha:";
+            lblSenhaMestra.AutoSize = true;
+            lblSenhaMestra.Font = new Font("Arial", 11.25F);
+            lblSenhaMestra.Location = new Point(253, 218);
+            lblSenhaMestra.Name = "lblSenhaMestra";
+            lblSenhaMestra.Size = new Size(102, 17);
+            lblSenhaMestra.TabIndex = 3;
+            lblSenhaMestra.Text = "Senha Mestra:";
             // 
             // lnkEsquecerSenha
             // 
             lnkEsquecerSenha.AutoSize = true;
             lnkEsquecerSenha.Font = new Font("Arial", 11.25F);
-            lnkEsquecerSenha.Location = new Point(354, 243);
+            lnkEsquecerSenha.Location = new Point(361, 243);
             lnkEsquecerSenha.Name = "lnkEsquecerSenha";
             lnkEsquecerSenha.Size = new Size(138, 17);
             lnkEsquecerSenha.TabIndex = 4;
@@ -90,7 +92,7 @@
             // btnEntrar
             // 
             btnEntrar.Font = new Font("Arial", 11.25F);
-            btnEntrar.Location = new Point(363, 353);
+            btnEntrar.Location = new Point(370, 353);
             btnEntrar.Name = "btnEntrar";
             btnEntrar.Size = new Size(163, 40);
             btnEntrar.TabIndex = 5;
@@ -100,7 +102,7 @@
             // btnCriarCofre
             // 
             btnCriarCofre.Font = new Font("Arial", 11.25F);
-            btnCriarCofre.Location = new Point(363, 399);
+            btnCriarCofre.Location = new Point(370, 399);
             btnCriarCofre.Name = "btnCriarCofre";
             btnCriarCofre.Size = new Size(163, 40);
             btnCriarCofre.TabIndex = 6;
@@ -120,7 +122,7 @@
             // btnSair
             // 
             btnSair.Font = new Font("Arial", 11.25F);
-            btnSair.Location = new Point(363, 445);
+            btnSair.Location = new Point(370, 445);
             btnSair.Name = "btnSair";
             btnSair.Size = new Size(163, 40);
             btnSair.TabIndex = 8;
@@ -137,20 +139,44 @@
             lblPassManager.Text = "GhostPassManager";
             lblPassManager.TextAlign = ContentAlignment.TopCenter;
             // 
+            // lblMinimizar
+            // 
+            lblMinimizar.BorderStyle = BorderStyle.Fixed3D;
+            lblMinimizar.Font = new Font("Arial", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblMinimizar.Location = new Point(837, 9);
+            lblMinimizar.Name = "lblMinimizar";
+            lblMinimizar.Size = new Size(32, 24);
+            lblMinimizar.TabIndex = 10;
+            lblMinimizar.Text = "-";
+            lblMinimizar.TextAlign = ContentAlignment.TopCenter;
+            // 
+            // lblSair
+            // 
+            lblSair.BorderStyle = BorderStyle.Fixed3D;
+            lblSair.Font = new Font("Arial", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblSair.Location = new Point(875, 9);
+            lblSair.Name = "lblSair";
+            lblSair.Size = new Size(32, 24);
+            lblSair.TabIndex = 11;
+            lblSair.Text = "×";
+            lblSair.TextAlign = ContentAlignment.TopCenter;
+            // 
             // frmLogin
             // 
             AutoScaleDimensions = new SizeF(8F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(914, 680);
+            Controls.Add(lblSair);
+            Controls.Add(lblMinimizar);
             Controls.Add(lblPassManager);
             Controls.Add(btnSair);
             Controls.Add(lblVersao);
             Controls.Add(btnCriarCofre);
             Controls.Add(btnEntrar);
             Controls.Add(lnkEsquecerSenha);
-            Controls.Add(lblSenha);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            Controls.Add(lblSenhaMestra);
+            Controls.Add(txtSenha);
+            Controls.Add(txtUsuario);
             Controls.Add(lblUsuario);
             Font = new Font("Arial", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             FormBorderStyle = FormBorderStyle.None;
@@ -164,14 +190,16 @@
         #endregion
 
         private Label lblUsuario;
-        private TextBox textBox1;
-        private TextBox textBox2;
-        private Label lblSenha;
+        private TextBox txtUsuario;
+        private TextBox txtSenha;
+        private Label lblSenhaMestra;
         private LinkLabel lnkEsquecerSenha;
         private Button btnEntrar;
         private Button btnCriarCofre;
         private Label lblVersao;
         private Button btnSair;
         private Label lblPassManager;
+        private Label lblMinimizar;
+        private Label lblSair;
     }
 }
