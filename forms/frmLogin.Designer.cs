@@ -36,10 +36,10 @@
             btnEntrar = new Button();
             btnCriarCofre = new Button();
             lblVersao = new Label();
-            btnSair = new Button();
             lblPassManager = new Label();
             lblMinimizar = new Label();
             lblSair = new Label();
+            btnSair = new Button();
             SuspendLayout();
             // 
             // lblUsuario
@@ -98,6 +98,7 @@
             btnEntrar.TabIndex = 5;
             btnEntrar.Text = "Entrar";
             btnEntrar.UseVisualStyleBackColor = true;
+            btnEntrar.Click += btnEntrar_Click;
             // 
             // btnCriarCofre
             // 
@@ -108,6 +109,7 @@
             btnCriarCofre.TabIndex = 6;
             btnCriarCofre.Text = "Criar Cofre";
             btnCriarCofre.UseVisualStyleBackColor = true;
+            btnCriarCofre.Click += btnCriarCofre_Click;
             // 
             // lblVersao
             // 
@@ -119,17 +121,6 @@
             lblVersao.TabIndex = 7;
             lblVersao.Text = "Versão: 1.0.0";
             // 
-            // btnSair
-            // 
-            btnSair.Font = new Font("Arial", 11.25F);
-            btnSair.Location = new Point(327, 444);
-            btnSair.Name = "btnSair";
-            btnSair.Size = new Size(163, 40);
-            btnSair.TabIndex = 8;
-            btnSair.Text = "Sair";
-            btnSair.UseVisualStyleBackColor = true;
-            btnSair.Click += BtnSair_Click;
-            // 
             // lblPassManager
             // 
             lblPassManager.Font = new Font("Arial", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
@@ -137,7 +128,7 @@
             lblPassManager.Name = "lblPassManager";
             lblPassManager.Size = new Size(776, 35);
             lblPassManager.TabIndex = 9;
-            lblPassManager.Text = "GhostPassManager";
+            lblPassManager.Text = "👻 GhostPassManager";
             lblPassManager.TextAlign = ContentAlignment.TopCenter;
             // 
             // lblMinimizar
@@ -164,15 +155,26 @@
             lblSair.TextAlign = ContentAlignment.TopCenter;
             lblSair.Click += lblSair_Click;
             // 
+            // btnSair
+            // 
+            btnSair.Font = new Font("Arial", 11.25F);
+            btnSair.Location = new Point(327, 548);
+            btnSair.Name = "btnSair";
+            btnSair.Size = new Size(163, 40);
+            btnSair.TabIndex = 21;
+            btnSair.Text = "Sair";
+            btnSair.UseVisualStyleBackColor = true;
+            btnSair.Click += btnSair_Click_1;
+            // 
             // frmLogin
             // 
             AutoScaleDimensions = new SizeF(8F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 600);
+            Controls.Add(btnSair);
             Controls.Add(lblSair);
             Controls.Add(lblMinimizar);
             Controls.Add(lblPassManager);
-            Controls.Add(btnSair);
             Controls.Add(lblVersao);
             Controls.Add(btnCriarCofre);
             Controls.Add(btnEntrar);
@@ -200,10 +202,10 @@
         private Button btnEntrar;
         private Button btnCriarCofre;
         private Label lblVersao;
-        private Button btnSair;
         private Label lblPassManager;
         private Label lblMinimizar;
         private Label lblSair;
+        private Button btnSair;
 
         public EventHandler btnSair_Click { get; private set; }
     }

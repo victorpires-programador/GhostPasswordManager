@@ -14,5 +14,27 @@ namespace GhostPasswordManager.forms
         {
             InitializeComponent();
         }
+
+        private void lblMinimizar_Click(object sender, EventArgs e)
+        {
+            this.WindowState = FormWindowState.Minimized;
+        }
+
+        private void btnSair_Click(object sender, EventArgs e)
+        {
+            frmLogin login = new frmLogin();
+            login.Show();
+            this.Hide();
+        }
+
+        private void lblSair_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+        private void btnCofre_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
