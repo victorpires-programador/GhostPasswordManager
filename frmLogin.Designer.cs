@@ -128,6 +128,7 @@
             btnSair.TabIndex = 8;
             btnSair.Text = "Sair";
             btnSair.UseVisualStyleBackColor = true;
+            btnSair.Click += BtnSair_Click;
             // 
             // lblPassManager
             // 
@@ -149,6 +150,7 @@
             lblMinimizar.TabIndex = 10;
             lblMinimizar.Text = "-";
             lblMinimizar.TextAlign = ContentAlignment.TopCenter;
+            lblMinimizar.Click += lblMinimizar_Click;
             // 
             // lblSair
             // 
@@ -160,6 +162,7 @@
             lblSair.TabIndex = 11;
             lblSair.Text = "×";
             lblSair.TextAlign = ContentAlignment.TopCenter;
+            lblSair.Click += lblSair_Click;
             // 
             // frmLogin
             // 
@@ -201,5 +204,7 @@
         private Label lblPassManager;
         private Label lblMinimizar;
         private Label lblSair;
+
+        public EventHandler btnSair_Click { get; private set; }
     }
 }
